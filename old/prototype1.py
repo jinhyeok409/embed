@@ -6,9 +6,9 @@ from tapo import ApiClient
 from tapo.requests import Color
 
 # Tapo 계정 정보
-TAPO_USERNAME = "kjh122764@naver.com"
-TAPO_PASSWORD = "qq12345678"
-TAPO_BULB_IP = "192.168.1.58"  # 전구의 로컬 IP 주소
+TAPO_USERNAME = ""
+TAPO_PASSWORD = ""
+TAPO_BULB_IP = ""  # 전구의 로컬 IP 주소
 
 # MediaPipe 손 인식 모듈 초기화
 hands = mp_hands.Hands(
